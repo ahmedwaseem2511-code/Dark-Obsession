@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Obsession</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#000;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h1{
+color:#ff4081;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff4081;
+}
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(45deg,#000,#1a1a1a);
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.store{
+padding:60px 40px;
+text-align:center;
+}
+
+.store h2{
+margin-bottom:40px;
+font-size:30px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1c1c1c;
+padding:15px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(255,64,129,0.3);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.card p{
+color:#ff4081;
+font-weight:bold;
+}
+
+button{
+margin-top:10px;
+padding:10px;
+border:none;
+background:#ff4081;
+color:white;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff1f6a;
+}
+
+.about{
+padding:60px 40px;
+text-align:center;
+background:#111;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+@media(max-width:600px){
+.hero h2{
+font-size:26px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dark Obsession</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#store">Store</a>
+<a href="#about">About</a>
+<a href="#" onclick="toggleLogin()">Login</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h2>Luxury Fragrance Collection</h2>
+<p>Discover your signature scent with Dark Obsession</p>
+</section>
+
+<section id="store" class="store">
+<h2>Our Collection (50ml)</h2>
+<div class="products">
+
+<!-- PRODUCTS -->
+
+<div class="card"><img src="images/delay.jpg.jpeg" alt=""><h3>Delay Sabaya</h3><p>Rs 1500</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/bed deisel.jpeg"><h3>Bed Diesel</h3><p>Rs 1350</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/azzaro wanted.jpeg"><h3>Azzaro Wanted</h3><p>Rs 1500</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/Gucci flora.jpeg"><h3>Gucci Flora</h3><p>Rs 1750</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/creed awentus.jpeg"><h3>Creed Aventus</h3><p>Rs 1600</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/cool water 1.jpeg"><h3>Cool Water</h3><p>Rs 1350</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/dior suvage 1.jpeg"><h3>Dior Suvage</h3><p>Rs 1300</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/blue de chennal.jpeg"><h3>Blue De Chanel</h3><p>Rs 1450</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/dior suvage 3.jpeg"><h3>Dior Suvage</h3><p>Rs 1350</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/uroosa j.jpeg"><h3>Uroosa J.</h3><p>Rs 1650</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/mehek e janam.jpeg"><h3>Mehek E Janam</h3><p>Rs 1650</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/lady million.jpeg"><h3>Lady Million</h3><p>Rs 1360</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/kirki savage.jpeg"><h3>Kirki Mist</h3><p>Rs 1750</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/majestic oud.jpeg"><h3>Majestic Oud</h3><p>Rs 1760</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/dior suvage2.jpeg"><h3>Dior Suvage</h3><p>Rs 1950</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/dior suvage 4.jpeg"><h3>Dior Sauvage</h3><p>Rs 1860</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/cool water.jpeg"><h3>Cool Water</h3><p>Rs 2000</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/creed awentus 2.jpeg"><h3>Creed Awentus</h3><p>Rs 1750</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/blue de chennal.jpeg"><h3>Blue De Chennel</h3><p>Rs 1500</p><button onclick="order()">Order Now</button></div>
+<div class="card"><img src="images/1234.jpg.jpeg"><h3>Azzaro Wanted</h3><p>Rs 1750</p><button onclick="order()">Order Now</button></div>
+</div>
+</section>
+
+<section id="about" class="about">
+<h2>About Us</h2>
+<p>Premium quality fragrances at affordable prices.</p>
+<p>📞 0333-2243152</p>
+<p>📞 0323-2286693</p>
+<p>📧 azizpobox1@yahoo.com</p>
+<p>📍 Karachi, Pakistan</p>
+<p>For orders and inquiries, please contact us via phone or email.</p>
+<button onclick="logout()">Logout</button>
+</section>
+
+<footer>
+<p>© 2026 Dark Obsession</p>
+</footer>
+
+<script>
+function order(){
+document.getElementById("about").scrollIntoView({behavior:"smooth"});
+}
+
+function toggleLogin(){
+alert("Demo Login System (Frontend Only)");
+}
+
+function logout(){
+alert("Logged Out Successfully");
+}
+</script>
+
+</body>
+</html>
